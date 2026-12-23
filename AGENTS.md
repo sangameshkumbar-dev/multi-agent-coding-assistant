@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Agent definitions, run order, languages and sample outputs live in `src/lib/agents.ts`; the page derives every agent's status and output from a single step counter. Why: swapping sample output for real AI later touches one module.
